@@ -18,9 +18,10 @@ sudo apt install curl jq -y
 
 sudo mv sysinfo.sh /usr/local/bin/sysinfo
 
-Now you can just type:   sysinfo
+Now you can just type:      sysinfo
 
 This will give you:
+
                      Hostname
 
                      IP address
